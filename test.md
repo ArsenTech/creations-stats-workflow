@@ -1,8 +1,8 @@
 ### 📘 Minimal Design
 
 <!-- MINIMAL-START -->
-- [arsentech.github.io](https://github.com/ArsenTech/arsentech.github.io) - ⭐ 3 - 🌐 ArsenTech's Official Personal Website
-- [clamav-gui](https://github.com/ArsenTech/clamav-gui) - ⭐ 37 - 🛡️ A GUI for ClamAV Antivirus that makes the Antivirus itself look professional and work exactly like ClamAV
+- [arsentech.github.io](https://github.com/ArsenTech/arsentech.github.io) - ⭐ 2 - 🌐 ArsenTech's Official Personal Website
+- [clamav-gui](https://github.com/ArsenTech/clamav-gui) - ⭐ 43 - 🛡️ A GUI for ClamAV Antivirus that makes the Antivirus itself look professional and work exactly like ClamAV
 - [creations-stats-workflow](https://github.com/ArsenTech/creations-stats-workflow) - ⭐ 1 - 📘 A Github Action that generates user's portfolio stats (Repositories and Gists). Perfect for profile readme customization!
 - [downloads](https://github.com/ArsenTech/downloads) - ⭐ 3 - 📁 CDN for supporting the new downloads page of ArsenTech's website
 - [i18n-translator](https://github.com/ArsenTech/i18n-translator) - ⭐ 1 - 🌍 A Universal Translator that helps you localize and translate some apps into your native language
