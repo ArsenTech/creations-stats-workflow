@@ -71,6 +71,7 @@ The **Creations Stats** GitHub action helps you retrieve the latest repository d
   - ⚖️ MIT License
   - ⭐ Stargazers: 3
   - 🍴 Forks: 1
+
 ### Built With
 - [![Typescript][typescript-shield]][typescript-url]
 - [![NodeJS][node-shield]][node-url]
@@ -78,6 +79,19 @@ The **Creations Stats** GitHub action helps you retrieve the latest repository d
 - [![Dependabot][dependabot-shield]][dependabot-url]
 - [![Octokit][octokit-shield]][octokit-url]
 - [![YAML][yaml-shield]][yaml-url]
+
+[typescript-shield]: https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white
+[typescript-url]: https://www.typescriptlang.org/
+[node-shield]: https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white
+[node-url]: https://nodejs.org/en
+[gh-actions-shield]: https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white
+[gh-actions-url]: https://docs.github.com/en/actions
+[dependabot-shield]: https://img.shields.io/badge/dependabot-025E8C?style=for-the-badge&logo=dependabot&logoColor=white
+[dependabot-url]: https://docs.github.com/en/code-security/getting-started/dependabot-quickstart-guide
+[octokit-shield]: https://img.shields.io/badge/Octokit-%23121011.svg?style=for-the-badge&logo=github&logoColor=white
+[octokit-url]: https://github.com/octokit/octokit.js/
+[yaml-shield]: https://img.shields.io/badge/yaml-%23ffffff.svg?style=for-the-badge&logo=yaml&logoColor=151515
+[yaml-url]: https://yaml.org/
 
 ### Planned Improvements
 - [ ] Migration into GraphQL
@@ -152,6 +166,10 @@ This website follows [Semantic Versioning](https://semver.org/). You can view th
 Check out our awesome sponsors! ❤️
 [![Sponsors List][sponsors-list]][sponsors-link]
 
+[sponsors-list]: https://raw.githubusercontent.com/ArsenTech/creations-stats-workflow/main/public/sponsors/sponsors.svg
+[sponsors-link]: https://github.com/sponsors/ArsenTech
+[sponsors-badge]: https://img.shields.io/static/v1?label=Sponsor&message=%E2%9D%A4&logo=GitHub&color=%23fe8e86
+
 ## Contributing
 Contributions are Always Welcome! Please read both [Code of Conduct][code-of-conduct-url] and [CONTRIBUTING.md][contributing-url] before contributing.
 ### Top Contributors
@@ -159,6 +177,9 @@ Contributions are Always Welcome! Please read both [Code of Conduct][code-of-con
 
 ## Star History
 [![Star History Chart][star-history-chart]][star-history-url]
+
+[star-history-chart]: https://api.star-history.com/svg?repos=ArsenTech/creations-stats-workflow&type=date
+[star-history-url]: https://www.star-history.com/#ArsenTech/creations-stats-workflow&type=date
 
 ## License
 Distributed under the MIT License. See [LICENSE.md][license-url] for more information.
@@ -176,51 +197,34 @@ Distributed under the MIT License. See [LICENSE.md][license-url] for more inform
 > Patreon [ArsenTech][patreon-url] &nbsp;&middot;&nbsp;
 > [ArsenTech's Website][website-url]
 
-<!-- Markdown Links -->
-[star-history-chart]: https://api.star-history.com/svg?repos=ArsenTech/creations-stats-workflow&type=date
-[star-history-url]: https://www.star-history.com/#ArsenTech/creations-stats-workflow&type=date
-[contributors-shield]: https://img.shields.io/github/contributors/ArsenTech/creations-stats-workflow.svg?color=%2322b455
-[contributors-url]: https://github.com/ArsenTech/creations-stats-workflow/graphs/contributors
-[top-contributors]: https://contrib.rocks/image?repo=ArsenTech/creations-stats-workflow
-[forks-shield]: https://img.shields.io/github/forks/ArsenTech/creations-stats-workflow.svg?color=%2322b455
-[forks-url]: https://github.com/ArsenTech/creations-stats-workflow/network/members
-[stars-shield]: https://img.shields.io/github/stars/ArsenTech/creations-stats-workflow.svg?color=%2322b455
-[stars-url]: https://github.com/ArsenTech/creations-stats-workflow/stargazers
-[issues-shield]: https://img.shields.io/github/issues/ArsenTech/creations-stats-workflow.svg
-[issues-url]: https://github.com/ArsenTech/creations-stats-workflow/issues
-[license-shield]: https://img.shields.io/github/license/ArsenTech/creations-stats-workflow
-[license-url]: https://github.com/ArsenTech/creations-stats-workflow/blob/main/license.md
-[version-shield]: https://img.shields.io/github/v/release/ArsenTech/creations-stats-workflow?sort=semver&display_name=release&logo=github&label=Marketplace
-[version-url]: https://github.com/marketplace/actions/creations-stats-workflow
-[dependents-shield]: https://badgen.net/github/dependents-repo/ArsenTech/creations-stats-workflow?icon=github&label=Total%20Users
-[dependents-url]: https://github.com/ArsenTech/creations-stats-workflow/network/dependents
-[status-shield]: https://img.shields.io/github/actions/workflow/status/ArsenTech/creations-stats-workflow/build.yml
-[status-url]: https://github.com/ArsenTech/creations-stats-workflow/actions/workflows/build.yml
+<!-- Markdown Badges -->
 [commits-since-shield]: https://img.shields.io/github/commits-since/ArsenTech/creations-stats-workflow/latest?color=%2322b455&label=Commits%20since%20latest%20version
 [created-at-shield]: https://img.shields.io/github/created-at/ArsenTech/creations-stats-workflow
 [repo-size-shield]: https://img.shields.io/github/repo-size/ArsenTech/creations-stats-workflow
+[status-shield]: https://img.shields.io/github/actions/workflow/status/ArsenTech/creations-stats-workflow/build.yml
+[contributors-shield]: https://img.shields.io/github/contributors/ArsenTech/creations-stats-workflow.svg?color=%2322b455
+[forks-shield]: https://img.shields.io/github/forks/ArsenTech/creations-stats-workflow.svg?color=%2322b455
+[stars-shield]: https://img.shields.io/github/stars/ArsenTech/creations-stats-workflow.svg?color=%2322b455
+[issues-shield]: https://img.shields.io/github/issues/ArsenTech/creations-stats-workflow.svg
+[license-shield]: https://img.shields.io/github/license/ArsenTech/creations-stats-workflow
+[version-shield]: https://img.shields.io/github/v/release/ArsenTech/creations-stats-workflow?sort=semver&display_name=release&logo=github&label=Marketplace
+[dependents-shield]: https://badgen.net/github/dependents-repo/ArsenTech/creations-stats-workflow?icon=github&label=Total%20Users
+
+<!-- Markdown Links -->
+[contributors-url]: https://github.com/ArsenTech/creations-stats-workflow/graphs/contributors
+[top-contributors]: https://contrib.rocks/image?repo=ArsenTech/creations-stats-workflow
+[forks-url]: https://github.com/ArsenTech/creations-stats-workflow/network/members
+[stars-url]: https://github.com/ArsenTech/creations-stats-workflow/stargazers
+[issues-url]: https://github.com/ArsenTech/creations-stats-workflow/issues
+[license-url]: https://github.com/ArsenTech/creations-stats-workflow/blob/main/license.md
+[version-url]: https://github.com/marketplace/actions/creations-stats-workflow
+[dependents-url]: https://github.com/ArsenTech/creations-stats-workflow/network/dependents
+[status-url]: https://github.com/ArsenTech/creations-stats-workflow/actions/workflows/build.yml
 [code-of-conduct-url]: https://github.com/ArsenTech/creations-stats-workflow/blob/main/CODE_OF_CONDUCT.md
 [contributing-url]: https://github.com/ArsenTech/creations-stats-workflow/blob/main/CONTRIBUTING.md
 [changelog-url]: https://github.com/ArsenTech/creations-stats-workflow/blob/main/CHANGELOG.md
 [website-url]: https://arsentech-yt.vercel.app
 [repo-example-link]: https://github.com/ArsenTech/creations-stats-workflow
-[sponsors-list]: https://raw.githubusercontent.com/ArsenTech/creations-stats-workflow/main/public/sponsors/sponsors.svg
-[sponsors-link]: https://github.com/sponsors/ArsenTech
-[sponsors-badge]: https://img.shields.io/static/v1?label=Sponsor&message=%E2%9D%A4&logo=GitHub&color=%23fe8e86
-
-<!-- Languages -->
-[typescript-shield]: https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white
-[typescript-url]: https://www.typescriptlang.org/
-[node-shield]: https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white
-[node-url]: https://nodejs.org/en
-[gh-actions-shield]: https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white
-[gh-actions-url]: https://docs.github.com/en/actions
-[dependabot-shield]: https://img.shields.io/badge/dependabot-025E8C?style=for-the-badge&logo=dependabot&logoColor=white
-[dependabot-url]: https://docs.github.com/en/code-security/getting-started/dependabot-quickstart-guide
-[octokit-shield]: https://img.shields.io/badge/Octokit-%23121011.svg?style=for-the-badge&logo=github&logoColor=white
-[octokit-url]: https://github.com/octokit/octokit.js/
-[yaml-shield]: https://img.shields.io/badge/yaml-%23ffffff.svg?style=for-the-badge&logo=yaml&logoColor=151515
-[yaml-url]: https://yaml.org/
 
 <!-- External Links -->
 [yt-shield]: https://img.shields.io/badge/ArsenTech%20-222222.svg?&style=for-the-badge&logo=YouTube&logoColor=%23FF0000
