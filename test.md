@@ -14,12 +14,12 @@
 <!-- DETAILED-START -->
 - [arsentech.github.io](https://github.com/ArsenTech/arsentech.github.io) - 🌐 ArsenTech's Official Personal Website
   - ⚖️ MIT License
-  - ⭐ Stargazers: 3
+  - ⭐ Stargazers: 2
   - 🍴 Forks: 1
 - [clamav-gui](https://github.com/ArsenTech/clamav-gui) - 🛡️ A GUI for ClamAV Antivirus that makes the Antivirus itself look professional and work exactly like ClamAV
   - ⚖️ GNU General Public License v3.0
-  - ⭐ Stargazers: 37
-  - 🍴 Forks: 7
+  - ⭐ Stargazers: 43
+  - 🍴 Forks: 9
 - [creations-stats-workflow](https://github.com/ArsenTech/creations-stats-workflow) - 📘 A Github Action that generates user's portfolio stats (Repositories and Gists). Perfect for profile readme customization!
   - ⚖️ MIT License
   - ⭐ Stargazers: 1
